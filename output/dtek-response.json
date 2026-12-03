@@ -1,160 +1,6 @@
 {
   "result": true,
   "data": {
-    "17/46": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "14": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "14/А": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "14/Б": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "14/В": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "12": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "18/Б": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "19": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "19/А": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "23/А": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "23/Б": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "21": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "21/А": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "19/Б": {
-      "sub_type": "Аварійні ремонтні роботи",
-      "start_date": "16:14 03.12.2026",
-      "end_date": "02:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
     "7": {
       "sub_type": "",
       "start_date": "",
@@ -166,7 +12,51 @@
       "voluntarily": null,
       "cek": null
     },
+    "19": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "12": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "23/Б": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
     "13/А": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "14/В": {
       "sub_type": "",
       "start_date": "",
       "end_date": "",
@@ -232,6 +122,39 @@
       "voluntarily": null,
       "cek": null
     },
+    "23/А": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "19/А": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "18/Б": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
     "5": {
       "sub_type": "",
       "start_date": "",
@@ -244,6 +167,28 @@
       "cek": null
     },
     "18": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "21/А": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "21": {
       "sub_type": "",
       "start_date": "",
       "end_date": "",
@@ -276,6 +221,17 @@
       "voluntarily": null,
       "cek": null
     },
+    "14": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
     "26": {
       "sub_type": "",
       "start_date": "",
@@ -288,6 +244,17 @@
       "cek": null
     },
     "27/А": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "14/Б": {
       "sub_type": "",
       "start_date": "",
       "end_date": "",
@@ -331,6 +298,17 @@
       "voluntarily": null,
       "cek": null
     },
+    "17/46": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
     "3": {
       "sub_type": "",
       "start_date": "",
@@ -354,6 +332,28 @@
       "cek": null
     },
     "13/Б": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "19/Б": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "14/А": {
       "sub_type": "",
       "start_date": "",
       "end_date": "",
@@ -536,7 +536,7 @@
   "showTablePlan": false,
   "showTableFact": true,
   "showUserGroup": false,
-  "updateTimestamp": "00:33 04.12.2026",
+  "updateTimestamp": "00:48 04.12.2026",
   "fact": {
     "data": {
       "1796335200": {
