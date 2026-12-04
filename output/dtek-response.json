@@ -34,6 +34,39 @@
       "voluntarily": null,
       "cek": null
     },
+    "13": {
+      "sub_type": "Аварійні ремонтні роботи",
+      "start_date": "07:19 04.12.2026",
+      "end_date": "11:19 04.12.2026",
+      "type": "2",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "13/А": {
+      "sub_type": "Аварійні ремонтні роботи",
+      "start_date": "07:19 04.12.2026",
+      "end_date": "11:19 04.12.2026",
+      "type": "2",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "15/41": {
+      "sub_type": "Аварійні ремонтні роботи",
+      "start_date": "07:19 04.12.2026",
+      "end_date": "11:19 04.12.2026",
+      "type": "2",
+      "sub_type_reason": [
+        "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
     "7": {
       "sub_type": "",
       "start_date": "",
@@ -78,17 +111,6 @@
       "voluntarily": null,
       "cek": null
     },
-    "13/А": {
-      "sub_type": "",
-      "start_date": "",
-      "end_date": "",
-      "type": "",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
     "14/В": {
       "sub_type": "",
       "start_date": "",
@@ -123,28 +145,6 @@
       "cek": null
     },
     "9": {
-      "sub_type": "",
-      "start_date": "",
-      "end_date": "",
-      "type": "",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "15/41": {
-      "sub_type": "",
-      "start_date": "",
-      "end_date": "",
-      "type": "",
-      "sub_type_reason": [
-        "GPV24.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "13": {
       "sub_type": "",
       "start_date": "",
       "end_date": "",
@@ -536,7 +536,7 @@
   "showTablePlan": false,
   "showTableFact": true,
   "showUserGroup": false,
-  "updateTimestamp": "09:01 04.12.2026",
+  "updateTimestamp": "09:18 04.12.2026",
   "fact": {
     "data": {
       "1796335200": {

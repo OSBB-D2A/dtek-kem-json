@@ -1,11 +1,11 @@
 {
   "source": "DTEK Kyiv Electricity Networks",
   "source_url": "https://www.dtek-kem.com.ua/ua/shutdowns",
-  "updateTimestamp": "09:01 04.12.2026",
+  "updateTimestamp": "09:18 04.12.2026",
   "street": {
-    "checked_at_utc": "2026-12-04T07:15:16.822460+00:00",
+    "checked_at_utc": "2026-12-04T07:20:32.565661+00:00",
     "street": "вул. Донця Михайла",
-    "updateTimestamp": "09:01 04.12.2026",
+    "updateTimestamp": "09:18 04.12.2026",
     "source_url": "https://www.dtek-kem.com.ua/ua/shutdowns",
     "building_count": 48,
     "data": {
@@ -38,6 +38,39 @@
         "type": "2",
         "sub_type_reason": [
           "GPV14.1"
+        ],
+        "voluntarily": null,
+        "cek": null
+      },
+      "13": {
+        "sub_type": "Аварійні ремонтні роботи",
+        "start_date": "07:19 04.12.2026",
+        "end_date": "11:19 04.12.2026",
+        "type": "2",
+        "sub_type_reason": [
+          "GPV24.1"
+        ],
+        "voluntarily": null,
+        "cek": null
+      },
+      "13/А": {
+        "sub_type": "Аварійні ремонтні роботи",
+        "start_date": "07:19 04.12.2026",
+        "end_date": "11:19 04.12.2026",
+        "type": "2",
+        "sub_type_reason": [
+          "GPV24.1"
+        ],
+        "voluntarily": null,
+        "cek": null
+      },
+      "15/41": {
+        "sub_type": "Аварійні ремонтні роботи",
+        "start_date": "07:19 04.12.2026",
+        "end_date": "11:19 04.12.2026",
+        "type": "2",
+        "sub_type_reason": [
+          "GPV24.1"
         ],
         "voluntarily": null,
         "cek": null
@@ -86,17 +119,6 @@
         "voluntarily": null,
         "cek": null
       },
-      "13/А": {
-        "sub_type": "",
-        "start_date": "",
-        "end_date": "",
-        "type": "",
-        "sub_type_reason": [
-          "GPV24.1"
-        ],
-        "voluntarily": null,
-        "cek": null
-      },
       "14/В": {
         "sub_type": "",
         "start_date": "",
@@ -131,28 +153,6 @@
         "cek": null
       },
       "9": {
-        "sub_type": "",
-        "start_date": "",
-        "end_date": "",
-        "type": "",
-        "sub_type_reason": [
-          "GPV24.1"
-        ],
-        "voluntarily": null,
-        "cek": null
-      },
-      "15/41": {
-        "sub_type": "",
-        "start_date": "",
-        "end_date": "",
-        "type": "",
-        "sub_type_reason": [
-          "GPV24.1"
-        ],
-        "voluntarily": null,
-        "cek": null
-      },
-      "13": {
         "sub_type": "",
         "start_date": "",
         "end_date": "",
@@ -540,9 +540,9 @@
     }
   },
   "building_2a": {
-    "checked_at_utc": "2026-12-04T07:15:16.822460+00:00",
+    "checked_at_utc": "2026-12-04T07:20:32.565661+00:00",
     "street": "вул. Донця Михайла",
-    "updateTimestamp": "09:01 04.12.2026",
+    "updateTimestamp": "09:18 04.12.2026",
     "source_url": "https://www.dtek-kem.com.ua/ua/shutdowns",
     "requested_building": "2A",
     "found": true,
@@ -695,6 +695,39 @@
         "voluntarily": null,
         "cek": null
       },
+      "13": {
+        "sub_type": "Аварійні ремонтні роботи",
+        "start_date": "07:19 04.12.2026",
+        "end_date": "11:19 04.12.2026",
+        "type": "2",
+        "sub_type_reason": [
+          "GPV24.1"
+        ],
+        "voluntarily": null,
+        "cek": null
+      },
+      "13/А": {
+        "sub_type": "Аварійні ремонтні роботи",
+        "start_date": "07:19 04.12.2026",
+        "end_date": "11:19 04.12.2026",
+        "type": "2",
+        "sub_type_reason": [
+          "GPV24.1"
+        ],
+        "voluntarily": null,
+        "cek": null
+      },
+      "15/41": {
+        "sub_type": "Аварійні ремонтні роботи",
+        "start_date": "07:19 04.12.2026",
+        "end_date": "11:19 04.12.2026",
+        "type": "2",
+        "sub_type_reason": [
+          "GPV24.1"
+        ],
+        "voluntarily": null,
+        "cek": null
+      },
       "7": {
         "sub_type": "",
         "start_date": "",
@@ -739,17 +772,6 @@
         "voluntarily": null,
         "cek": null
       },
-      "13/А": {
-        "sub_type": "",
-        "start_date": "",
-        "end_date": "",
-        "type": "",
-        "sub_type_reason": [
-          "GPV24.1"
-        ],
-        "voluntarily": null,
-        "cek": null
-      },
       "14/В": {
         "sub_type": "",
         "start_date": "",
@@ -784,28 +806,6 @@
         "cek": null
       },
       "9": {
-        "sub_type": "",
-        "start_date": "",
-        "end_date": "",
-        "type": "",
-        "sub_type_reason": [
-          "GPV24.1"
-        ],
-        "voluntarily": null,
-        "cek": null
-      },
-      "15/41": {
-        "sub_type": "",
-        "start_date": "",
-        "end_date": "",
-        "type": "",
-        "sub_type_reason": [
-          "GPV24.1"
-        ],
-        "voluntarily": null,
-        "cek": null
-      },
-      "13": {
         "sub_type": "",
         "start_date": "",
         "end_date": "",
@@ -1197,7 +1197,7 @@
     "showTablePlan": false,
     "showTableFact": true,
     "showUserGroup": false,
-    "updateTimestamp": "09:01 04.12.2026",
+    "updateTimestamp": "09:18 04.12.2026",
     "fact": {
       "data": {
         "1796335200": {
