@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-04T11:45:17.377256+00:00",
+  "checked_at_utc": "2026-12-04T11:50:14.825599+00:00",
   "street": "вул. Донця Михайла",
-  "updateTimestamp": "13:35 04.12.2026",
+  "updateTimestamp": "13:49 04.12.2026",
   "source_url": "https://www.dtek-kem.com.ua/ua/shutdowns",
   "building_count": 48,
   "data": {
@@ -346,11 +346,22 @@
       "voluntarily": null,
       "cek": null
     },
+    "3": {
+      "sub_type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "start_date": "13:30 04.12.2026",
+      "end_date": "20:00 04.12.2026",
+      "type": "2",
+      "sub_type_reason": [
+        "GPV14.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
     "5": {
-      "sub_type": "",
-      "start_date": "",
-      "end_date": "",
-      "type": "",
+      "sub_type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "start_date": "13:30 04.12.2026",
+      "end_date": "20:00 04.12.2026",
+      "type": "2",
       "sub_type_reason": [
         "GPV14.1"
       ],
@@ -358,21 +369,10 @@
       "cek": null
     },
     "2/Б": {
-      "sub_type": "",
-      "start_date": "",
-      "end_date": "",
-      "type": "",
-      "sub_type_reason": [
-        "GPV14.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "3": {
-      "sub_type": "",
-      "start_date": "",
-      "end_date": "",
-      "type": "",
+      "sub_type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "start_date": "13:30 04.12.2026",
+      "end_date": "20:00 04.12.2026",
+      "type": "2",
       "sub_type_reason": [
         "GPV14.1"
       ],
