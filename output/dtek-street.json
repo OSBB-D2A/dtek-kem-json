@@ -1,43 +1,10 @@
 {
-  "checked_at_utc": "2026-12-04T07:55:17.398760+00:00",
+  "checked_at_utc": "2026-12-04T08:00:17.435589+00:00",
   "street": "вул. Донця Михайла",
   "updateTimestamp": "09:47 04.12.2026",
   "source_url": "https://www.dtek-kem.com.ua/ua/shutdowns",
   "building_count": 48,
   "data": {
-    "3": {
-      "sub_type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-      "start_date": "07:00 04.12.2026",
-      "end_date": "10:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV14.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "5": {
-      "sub_type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-      "start_date": "07:00 04.12.2026",
-      "end_date": "10:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV14.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "2/Б": {
-      "sub_type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-      "start_date": "07:00 04.12.2026",
-      "end_date": "10:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV14.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
     "7": {
       "sub_type": "",
       "start_date": "",
@@ -192,6 +159,17 @@
       "voluntarily": null,
       "cek": null
     },
+    "5": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV14.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
     "18": {
       "sub_type": "",
       "start_date": "",
@@ -221,6 +199,17 @@
       "type": "",
       "sub_type_reason": [
         "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "2/Б": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV14.1"
       ],
       "voluntarily": null,
       "cek": null
@@ -320,6 +309,17 @@
       "type": "",
       "sub_type_reason": [
         "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "3": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV14.1"
       ],
       "voluntarily": null,
       "cek": null

@@ -1,39 +1,6 @@
 {
   "result": true,
   "data": {
-    "3": {
-      "sub_type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-      "start_date": "07:00 04.12.2026",
-      "end_date": "10:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV14.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "5": {
-      "sub_type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-      "start_date": "07:00 04.12.2026",
-      "end_date": "10:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV14.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
-    "2/Б": {
-      "sub_type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-      "start_date": "07:00 04.12.2026",
-      "end_date": "10:00 04.12.2026",
-      "type": "2",
-      "sub_type_reason": [
-        "GPV14.1"
-      ],
-      "voluntarily": null,
-      "cek": null
-    },
     "7": {
       "sub_type": "",
       "start_date": "",
@@ -188,6 +155,17 @@
       "voluntarily": null,
       "cek": null
     },
+    "5": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV14.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
     "18": {
       "sub_type": "",
       "start_date": "",
@@ -217,6 +195,17 @@
       "type": "",
       "sub_type_reason": [
         "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "2/Б": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV14.1"
       ],
       "voluntarily": null,
       "cek": null
@@ -316,6 +305,17 @@
       "type": "",
       "sub_type_reason": [
         "GPV24.1"
+      ],
+      "voluntarily": null,
+      "cek": null
+    },
+    "3": {
+      "sub_type": "",
+      "start_date": "",
+      "end_date": "",
+      "type": "",
+      "sub_type_reason": [
+        "GPV14.1"
       ],
       "voluntarily": null,
       "cek": null
