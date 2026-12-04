@@ -1,17 +1,17 @@
 {
-  "checked_at_utc": "2026-12-04T15:30:16.645438+00:00",
+  "checked_at_utc": "2026-12-04T15:35:15.269890+00:00",
   "street": "вул. Донця Михайла",
-  "updateTimestamp": "17:20 04.12.2026",
+  "updateTimestamp": "17:32 04.12.2026",
   "source_url": "https://www.dtek-kem.com.ua/ua/shutdowns",
   "requested_building": "2A",
   "found": true,
   "matched_key": "2А",
-  "record_state": "source_fields_present",
+  "record_state": "source_fields_empty",
   "data": {
-    "sub_type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-    "start_date": "12:39 04.12.2026",
-    "end_date": "18:30 04.12.2026",
-    "type": "2",
+    "sub_type": "",
+    "start_date": "",
+    "end_date": "",
+    "type": "",
     "sub_type_reason": [
       "GPV24.1"
     ],
